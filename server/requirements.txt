@@ -1,0 +1,14 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+httpx==0.28.1
+cryptography==44.0.0
+PyGithub==2.10.0
+anthropic==1.2.0
+openai==1.59.6
+
+# dev / test
+pytest==8.3.4
+pytest-asyncio==0.25.2
+respx==0.22.0
